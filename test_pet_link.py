@@ -27,7 +27,7 @@ class LinkTests(unittest.TestCase):
         with patch.dict(os.environ):
             os.environ.pop('FISH_CAMERA_SOURCE',None)
             self.assertEqual(camera_source('http://esp/stream'),'http://esp/stream')
-            for value, expected in [('0',0), (' 1 ',1), ('', 'http://esp/stream'), ('http://192.168.4.1:81/stream','http://192.168.4.1:81/stream')]:
+            for value, expected in [('0',0), (' 1 ',1), ('', 'http://esp/stream'), ('http://cam.local/stream','http://cam.local/stream')]:
                 os.environ['FISH_CAMERA_SOURCE'] = value
                 self.assertEqual(camera_source('http://esp/stream'), expected)
         self.assertEqual(Link()._command(), [sys.executable,'-X','utf8','-u',str(BACKEND),'--mode','camera'])

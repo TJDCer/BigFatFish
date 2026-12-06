@@ -11,7 +11,7 @@ from mediapipe.tasks.python import vision
 
 
 # ---------- 配置：第一次只需关注 CAMERA ----------
-CAMERA = "http://192.168.4.1:81/stream"  # ESP32-CAM；换回电脑摄像头时改为 0
+CAMERA = 0  # 0 = 内置摄像头；也可以填网络视频流地址
 WINDOW_SECONDS = 30         # 抬头率的滚动统计窗口
 CALIB_SECONDS = 2.0         # 每次校准保持姿势的时间
 MIN_FACE_WIDTH = 90         # 单位：像素。脸太小，不估算眼睛和姿态
