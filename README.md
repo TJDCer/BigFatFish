@@ -1,10 +1,48 @@
-# 大肥鱼桌面伙伴 · 进展记录
+<p align="center">
+  <img src="docs/images/hero.png" alt="大肥鱼桌面伙伴 BigFatFish" width="100%">
+</p>
 
-> 一个「会观察、会邀请、会陪你休息」的桌面伙伴：电脑摄像头负责看和判断，屏幕上的大肥鱼负责表达
+<h1 align="center">大肥鱼桌面伙伴 · BigFatFish</h1>
+
+<p align="center">
+  <b>一个会观察、会邀请、会陪你休息的桌面伙伴。</b><br>
+  电脑摄像头负责看和判断，屏幕上的大肥鱼负责表达，ESP32 负责把提醒带到桌面上（尚未接入）。
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0F766E">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-16A34A">
+  <img alt="Status" src="https://img.shields.io/badge/Status-in%20development-F59E0B">
+</p>
 
 ---
 
-## 1. 现在能做什么
+<table>
+<tr>
+<td width="30%" align="center"><img src="docs/images/mascot.png" width="220" alt="大肥鱼形象"><br><sub>大肥鱼 · 桌宠形象</sub></td>
+<td>
+
+**它不靠“提醒你努力”，而是先学会看：**
+
+- 👀 用摄像头判断你是在**看屏幕、读书、闭眼、摇头还是离开了座位**
+- 🌙 发现你**长时间闭眼**，会轻轻问一句「要休息吗」；**点一下头**就答应
+- 🍅 内置**番茄钟**：专注 25 分 / 短休 5 分，每 4 轮长休 15 分
+- 🐳 屏幕上的大肥鱼会**读书、打字、吃饭、睡觉、庆祝、跳舞**
+- 🎨 **六款皮肤**随时换，角色可以**在桌面自由散步**
+- 🔒 画面**只在内存分析，不保存、不上传**
+
+</td>
+</tr>
+</table>
+
+## 界面一览
+
+<p align="center">
+  <img src="docs/images/gallery-ui.png" alt="大肥鱼桌面伙伴界面截图" width="100%">
+</p>
+
+## 现在能做什么
 
 | 能力 | 状态 |
 |---|---|
@@ -22,31 +60,36 @@
 | 人格层：四维情感 → 台词/语速；轻养成（饱食/亲密/七级）；回忆与日结 | ✅ `--persona` 开启；界面含「回忆录/日结/今日记录」开关；默认关闭，只追加 `persona_*` / `growth_*` 事件 |
 | 误报纠正「这次不打扰」→ 会话内安静 20 分钟 | ✅ 已实现；长期偏好见保守方案 P2–P4 |
 | 摸头 / 快速转圈（后端手势识别） | ⚠️ 后端已实现并通过回放，**当前桌宠界面还没有把这些指针事件发出去** |
+| ESP32、灯、风扇、舵机等实体提醒 | ❌ 未接入 |
+| 日报、多日预测、原因归因 | ❌ 未实现（设计中） |
 
----
-
-## 2. 运行方式
+## 快速开始
 
 ### 依赖
 
-- Python 3，`opencv-python`、`pillow`、`mediapipe`、`sounddevice`（环境声）、`ultralytics`（仅碰杯用）
+- Python 3.13+，`opencv-python`、`pillow`、`mediapipe`、`sounddevice`（环境声）、`ultralytics`（仅碰杯用）
 - 项目自带模型：`face_landmarker.task`、`yolo11n.pt`
+
+```powershell
+pip install -r requirements-release.txt
+```
 
 ### 启动
 
-双击 **`启动摄像头桌宠.cmd`**，或：
+双击 **`启动摄像头桌宠.cmd`**，或在项目目录执行：
 
 ```powershell
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py"
+# 基础版
+python -X utf8 摄像头桌宠.py
 # 人格层（情感/养成，影子：只追加事件，不改变邀请）：
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --persona
+python -X utf8 摄像头桌宠.py --persona
 # 类脑影子模式：只记录与显示，不改变行为：
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --brain
+python -X utf8 摄像头桌宠.py --brain
 # 需要看到摄像头预览与黄色眼部关键点时：
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --debug
+python -X utf8 摄像头桌宠.py --debug
 # 换外接摄像头 / ESP32-CAM 视频流：
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --source 1
-python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --source http://192.168.4.1:81/stream
+python -X utf8 摄像头桌宠.py --source 1
+python -X utf8 摄像头桌宠.py --source http://192.168.4.1:81/stream
 ```
 
 ### 上手顺序
@@ -57,11 +100,26 @@ python -X utf8 "$HOME\Desktop\大肥鱼作品\摄像头桌宠.py" --source http:
 4. 点「R 询问」，5 秒内轻点一下头再抬起；或直接点「确认休息」。
 5. 想看番茄钟：点「开始专注」，界面会持续显示本轮与今日专注时长。
 
-**隐私：** 画面只在内存分析，不保存、不上传；日志只记事件与时长。摄像头可由「暂停感知」或关闭窗口释放。
+> **隐私：** 画面只在内存分析，不保存、不上传；日志只记事件与时长。摄像头可由「暂停感知」或关闭窗口释放。
 
----
+## 六款皮肤
 
-## 3. 架构
+<p align="center">
+  <img src="docs/images/gallery-skins.png" alt="六款皮肤" width="100%">
+</p>
+
+| 皮肤 | 风格 |
+|---|---|
+| `classic` | 经典浅色卡片，最接近 macOS 原生窗口 |
+| `ocean_glass` | 深色海洋玻璃，深蓝渐变 |
+| `pixel_console` | 像素控制台，等宽 / 网格质感 |
+| `lace_diary` | 蕾丝手帐，奶油纸感 |
+| `abyss_radar` | 深蓝观测站，仪表盘质感 |
+| `seapunk_grid` | 海朋克网格，青绿网格背景 |
+
+皮肤全部做对比度校验（正文 ≥ 4.5:1），字体与纹理授权见各皮肤目录。
+
+## 架构
 
 ```text
 摄像头(电脑) ──帧──> fish_camera 子进程 ──观测──> 大肥鱼.py(后端) ──事件──> 摄像头桌宠.py(界面)
@@ -92,9 +150,7 @@ ESP32 实体提醒(灯/风扇/舵机)  <── 计划中的串口指令 ── �
 | 手势：摸头往返 / 转圈角度 | 2 次 / 300° |
 | 纠正后安静期 | 1200 秒（仅本次运行） |
 
----
-
-## 4. 专注时间与日志
+## 专注时间与日志
 
 **专注时间的定义：番茄钟处于 `focusing` 且未暂停的累计秒数。** 微休息、手动暂停、短休长休、待机都不计入；切换轮次会先结算上一轮，避免重复计时。
 
@@ -131,9 +187,7 @@ burst  = clamp(100 - 25 × 每分钟突发次数, 0, 100)
 - **dBFS 不是声压级**：只能在同机、同增益下比较；系统麦克风自动增益会让数值失真，建议关闭 AGC。
 - 分数只叫「环境安静度」，不叫「专注度」；与闭眼等信号只并列展示，不作因果解释。
 
----
-
-## 5. 文件地图
+## 文件地图
 
 | 文件 | 作用 |
 |---|---|
@@ -164,18 +218,15 @@ burst  = clamp(100 - 25 × 每分钟突发次数, 0, 100)
 | `表情包桌宠.py` | 纯动作预览（不接摄像头） |
 | `import_action_atlases.py` | 从两套图集裁出 APNG 动作帧 |
 | `replays/*.jsonl` | 5 组回放：手势、碰杯、点头、番茄钟、冲突 |
-| `test_fish_*.py` / `test_pet_*.py` | 291 项自动测试 |
+| `test_fish_*.py` / `test_pet_*.py` | 自动测试 |
 | `meme_resources/` | 真实动作素材与许可 |
 | `action_packs/` | 图集原始素材（重建动作用） |
 | `原图素材/` | 原立绘、参考图、授权说明 |
 | 文档 | 本文、`环境噪声评级依据.md`、`FISH_BACKEND.md`（协议）、`CAMERA_ADAPTER.md`、`摄像头桌宠使用说明.md`、`表情包桌宠说明.md`、`新动作包导入说明.md`、`原图版素材定位.md` |
 
----
-
-## 6. 验证情况
+## 验证情况
 
 ```powershell
-cd "$HOME\Desktop\大肥鱼作品"
 python -B -X utf8 -m unittest discover -q          # 291 项，全绿
 python -X utf8 摄像头桌宠.py --smoke-test           # 界面 + 假链接/假麦克风，不碰硬件
 python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
@@ -184,7 +235,8 @@ python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
 - 回放与单元测试使用注入时钟，番茄钟 25 分钟、冷却 60 秒都不需要真实等待。
 - 断言的是**事件顺序、次数、关联 ID、最终状态**，不是“程序没报错”。
 - 手势、碰杯、噪声各有正负例：静止容器不触发、直线拖动不算转圈、漏检不计入保持时间、覆盖不足不给分。
-- 本机已实测麦克风电平（4 秒采样，dBFS 约 −96…−37），未保存音频。
+- 麦克风电平已实测（4 秒采样，dBFS 约 −96…−37），未保存音频。
+- 最新验证摘要见 [VALIDATION.txt](VALIDATION.txt)。
 
 ### 常见故障
 
@@ -201,9 +253,7 @@ python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
 5. 多显示器缩放、窗口移动后的坐标一致性；
 6. ESP32 提醒灯/风扇/舵机的时延与断连处理（未实现）。
 
----
-
-## 7. 已知限制
+## 已知限制
 
 - 低头不等于困倦；「疑似读书/看屏幕」是头姿代理，不是视线追踪，也不是意图识别。
 - 走神无法可靠测量，因此没有输出“专注度分数”。
@@ -212,17 +262,22 @@ python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
 - 环境声分数是相对电平，不是声压级；不在同机同增益下不可比。
 - 后台与界面共用同一状态机；界面只按 `deadline` 画倒计时，不能自行结束邀请或恢复计时。
 
----
+## 隐私
 
-## 8. 素材与授权
+- 摄像头画面**只在内存中分析，不保存、不上传**，也不写入磁盘。
+- 日志只记录事件类型与时长，不含画面、声音或人脸数据。
+- 麦克风音频只计算电平，**不录音、不落盘、不做语音识别**。
+- 设置与日志保存在本机用户目录（Windows 为 `%LOCALAPPDATA%\BigFishPet`），卸载即随目录删除。
+- 感知默认关闭，必须手动点「开启本机感知」才会打开摄像头。
+
+## 素材与授权
 
 - 动作 GIF：作者 **YunYueSama**，仓库 <https://github.com/YunYueSama/codex-deepseek-pet>；整理 wedfkewn/blue-fat-fish-meme-pack。按「大肥鱼项目署名许可 1.0」使用，完整许可见 `meme_resources/LICENSES/`。
 - 阅读、打字、餐盘等 APNG 来自 `troodon/dsh-big-fat-fish-girl` 图集裁帧。其 `ASSET_LICENSE.md` 明确**代码许可不覆盖角色美术**，未另外授予图像再分发/商用权利。
 - `原图素材/085.webp` 及其处理版来源为社区梗图收录页，原作者与授权未核实。
+- **本地演示可用；公开分发、商用或参赛展出前，请确认上述美术授权。**
 
----
-
-## 9. 下一步
+## 下一步
 
 1. 把桌宠指针事件接上后端，让摸头/转圈真正生效（当前只差前端转发）。
 2. 接 ESP32：`ask_rest` 时桌边灯柔和亮起，`rest_started` 变色，超时熄灭；断连不影响软件功能。
@@ -230,3 +285,7 @@ python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
 4. 日报：直接读 `logs/` 汇总专注时长、询问次数、接受率、环境声曲线，不新增采集。
 5. 在真实房间校准噪声基线，确认分数有区分度后再考虑「持续吵 → 提醒一次」。
 6. 按需继续找“真实动作”素材，优先补“举碗碰杯”和“醒来”的完整序列。
+
+---
+
+<p align="center"><sub>大肥鱼桌面伙伴 · 记录 2026-12-05 的可运行状态 · 代码 MIT · 素材许可各自独立</sub></p>

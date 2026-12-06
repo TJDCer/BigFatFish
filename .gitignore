@@ -1,0 +1,24 @@
+# 运行时数据（含个人日志，不入库）
+logs/
+*.jsonl.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# 测试/验收生成的截图
+skins/verification/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

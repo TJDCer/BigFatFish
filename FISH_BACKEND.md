@@ -7,7 +7,7 @@
 从项目根目录运行，不要在 `System32` 运行。回放与命令行验收不需要安装 MediaPipe、YOLO、OpenCV 或启动桌宠。
 
 ```powershell
-cd "$HOME\Desktop\gpt"
+cd <项目目录>
 python -m unittest discover -v -p 'test_fish*.py'
 python -m unittest -v test_fish_acceptance
 python '.\大肥鱼.py' --mode replay --replay '.\replays\nod.jsonl'
