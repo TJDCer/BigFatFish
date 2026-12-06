@@ -1,8 +1,6 @@
 # 大肥鱼桌面伙伴 · 进展记录
 
-> 一个「会观察、会邀请、会陪你休息」的桌面伙伴：电脑摄像头负责看和判断，屏幕上的大肥鱼负责表达，ESP32 负责把提醒带到桌面上（尚未接入）。
->
-> 本文记录 **2026-12-05** 的当前可运行状态。所有“已通过”均指自动测试或回放，真人识别准确率另见「仍待验证」。
+> 一个「会观察、会邀请、会陪你休息」的桌面伙伴：电脑摄像头负责看和判断，屏幕上的大肥鱼负责表达
 
 ---
 
@@ -24,8 +22,6 @@
 | 人格层：四维情感 → 台词/语速；轻养成（饱食/亲密/七级）；回忆与日结 | ✅ `--persona` 开启；界面含「回忆录/日结/今日记录」开关；默认关闭，只追加 `persona_*` / `growth_*` 事件 |
 | 误报纠正「这次不打扰」→ 会话内安静 20 分钟 | ✅ 已实现；长期偏好见保守方案 P2–P4 |
 | 摸头 / 快速转圈（后端手势识别） | ⚠️ 后端已实现并通过回放，**当前桌宠界面还没有把这些指针事件发出去** |
-| ESP32、灯、风扇、舵机等实体提醒 | ❌ 未接入 |
-| 日报、多日预测、原因归因 | ❌ 未实现（设计中） |
 
 ---
 
@@ -33,7 +29,7 @@
 
 ### 依赖
 
-- Python 3（本机为 3.15），`opencv-python`、`pillow`、`mediapipe`、`sounddevice`（环境声）、`ultralytics`（仅碰杯用）
+- Python 3，`opencv-python`、`pillow`、`mediapipe`、`sounddevice`（环境声）、`ultralytics`（仅碰杯用）
 - 项目自带模型：`face_landmarker.task`、`yolo11n.pt`
 
 ### 启动
@@ -223,7 +219,6 @@ python -B -S -X utf8 大肥鱼.py --mode replay --replay replays/nod.jsonl
 - 动作 GIF：作者 **YunYueSama**，仓库 <https://github.com/YunYueSama/codex-deepseek-pet>；整理 wedfkewn/blue-fat-fish-meme-pack。按「大肥鱼项目署名许可 1.0」使用，完整许可见 `meme_resources/LICENSES/`。
 - 阅读、打字、餐盘等 APNG 来自 `troodon/dsh-big-fat-fish-girl` 图集裁帧。其 `ASSET_LICENSE.md` 明确**代码许可不覆盖角色美术**，未另外授予图像再分发/商用权利。
 - `原图素材/085.webp` 及其处理版来源为社区梗图收录页，原作者与授权未核实。
-- **本地演示可用；公开分发、商用或参赛展出前，请确认上述美术授权。**
 
 ---
 
