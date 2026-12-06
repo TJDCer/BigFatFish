@@ -42,6 +42,11 @@
   <img src="docs/images/gallery-ui.png" alt="大肥鱼桌面伙伴界面截图" width="100%">
 </p>
 
+<p align="center">
+  <img src="docs/images/actions.gif" alt="桌宠待机动作" width="200">
+  <br><sub>逐帧动作素材（APNG → GIF）</sub>
+</p>
+
 ## 现在能做什么
 
 | 能力 | 状态 |
