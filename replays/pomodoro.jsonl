@@ -1,0 +1,14 @@
+{"t":0,"type":"cmd","name":"start"}
+{"t":1,"type":"cmd","name":"pause"}
+{"t":20,"type":"cmd","name":"resume"}
+{"t":21,"type":"cmd","name":"skip"}
+{"t":22,"type":"cmd","name":"start"}
+{"t":23,"type":"cmd","name":"pause_sensing"}
+{"t":1822,"type":"tick"}
+{"t":1823,"type":"cmd","name":"start"}
+{"t":3623,"type":"tick"}
+{"t":3624,"type":"cmd","name":"start"}
+{"t":5424,"type":"tick"}
+{"t":5425,"type":"cmd","name":"start"}
+{"t":7825,"type":"tick"}
+{"t":7826,"type":"cmd","name":"get_state"}

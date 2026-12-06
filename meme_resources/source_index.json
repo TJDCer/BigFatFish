@@ -1,0 +1,651 @@
+{
+  "schema_version": 1,
+  "generated": true,
+  "generator": "scripts/build_memes.py",
+  "summary": {
+    "animated_count": 15,
+    "independent_static_count": 13
+  },
+  "notes": [
+    "静态区只收独立静态作品，不再使用动画抽帧。",
+    "当前独立静态首批均为上游清单明确标记 CC0 的 DeepSeek/蓝色大肥鱼投稿。"
+  ],
+  "entries": [
+    {
+      "id": "wave",
+      "label": "挥手打招呼",
+      "media_type": "animated",
+      "category": "greeting",
+      "output": "memes/greeting/001-wave.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/wave-1.png",
+      "source_path": "design/sources/dense-v1/wave-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "de51f13aa411f788e9e486d80d6c4102ec2fe3ba3db7d62c9c7c92afd28dbc71",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "walk",
+      "label": "走路到场",
+      "media_type": "animated",
+      "category": "greeting",
+      "output": "memes/greeting/002-walk.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/walk-cycle.png",
+      "source_path": "design/sources/dense-v1/walk-cycle.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "8196c67b84bc81e21c62db6062c935906e3faf10b4342ab8f85bdbe814331ca5",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "jump",
+      "label": "开心蹦跳",
+      "media_type": "animated",
+      "category": "happy",
+      "output": "memes/happy/001-jump.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/jump-1.png",
+      "source_path": "design/sources/dense-v1/jump-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "d28e6768b694221bd37cfde511f51a2e10c59a039c5b372da003244cbfa40fe4",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "eat",
+      "label": "开吃",
+      "media_type": "animated",
+      "category": "food",
+      "output": "memes/food/001-eat.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/eat-1.png",
+      "source_path": "design/sources/dense-v1/eat-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "9ccc8bae4396029f55b4e47a730620ffae05a8dbc6d94c44e2e3616e1de34656",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "meal1",
+      "label": "拿出饭团",
+      "media_type": "animated",
+      "category": "food",
+      "output": "memes/food/002-meal-break-1.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/meal-1.png",
+      "source_path": "design/sources/stories-v1/meal-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "1ce436c7bd442c854daca890fee1fdf16afc3b6c479ff6f057c0cca513ec9c75",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "meal2",
+      "label": "吃饭团",
+      "media_type": "animated",
+      "category": "food",
+      "output": "memes/food/003-meal-break-2.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/meal-2.png",
+      "source_path": "design/sources/stories-v1/meal-2.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "1212f482307077035d5e8075a5780b592b7ddcbb8c2775671eaf0bc48de3e182",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "sleep",
+      "label": "准备睡觉",
+      "media_type": "animated",
+      "category": "sleep",
+      "output": "memes/sleep/001-sleep.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/sleep-1.png",
+      "source_path": "design/sources/dense-v1/sleep-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "089e82ffc989025f6f0d1e4faf6c43928f9e7f691e5350f80b621c67e932e316",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "dance",
+      "label": "跳舞",
+      "media_type": "animated",
+      "category": "entertainment",
+      "output": "memes/entertainment/001-dance.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/dance-1.png",
+      "source_path": "design/sources/dense-v1/dance-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "66b0125de76e55f05f406cf8ea07145b2d057907e4bb72133465dbf1291e6c4e",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "hum1",
+      "label": "哼歌",
+      "media_type": "animated",
+      "category": "entertainment",
+      "output": "memes/entertainment/002-hum-1.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/hum-1.png",
+      "source_path": "design/sources/stories-v1/hum-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "1048e5cab23841facf402b18669b64929388b8a8653548cec45d318731e7a621",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "hum2",
+      "label": "唱完有点害羞",
+      "media_type": "animated",
+      "category": "shy",
+      "output": "memes/shy/001-shy-hum.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/hum-2.png",
+      "source_path": "design/sources/stories-v1/hum-2.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "e7dcb197843b616da1612b432fecbc30b0059b3be9739a3cdcecf99c1cf89efb",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "sneak",
+      "label": "偷偷摸摸搞怪",
+      "media_type": "animated",
+      "category": "teasing",
+      "output": "memes/teasing/001-sneak.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/sneak-1.png",
+      "source_path": "design/sources/dense-v1/sneak-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "248b28fc0a145f8773ad4a8244a4dd6936de392ac56d40e01b3414f5ec722b06",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "token1",
+      "label": "token 梗",
+      "media_type": "animated",
+      "category": "money",
+      "output": "memes/money/001-token.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/token-1.png",
+      "source_path": "design/sources/stories-v1/token-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "21c4d6d2875e4920d28e581fdd34928ff31529931140be458c8e6f8508e1f20f",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "token2",
+      "label": "玩 token 被抓包",
+      "media_type": "animated",
+      "category": "surprised",
+      "output": "memes/surprised/001-caught-token.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/token-2.png",
+      "source_path": "design/sources/stories-v1/token-2.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "ca2654e09992ae615aae404f2bcb24f82d4a8d16eacc6e46b2c58d293b0a9679",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "tail",
+      "label": "轻轻摆尾",
+      "media_type": "animated",
+      "category": "affection",
+      "output": "memes/affection/001-tail-sway.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/stories-v1/tail-1.png",
+      "source_path": "design/sources/stories-v1/tail-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "5dde9da520d15c80eb80f5d01efa0fc196ea195349bef7c6ce59d772f296eb09",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "idle",
+      "label": "待机回复",
+      "media_type": "animated",
+      "category": "reply",
+      "output": "memes/reply/001-idle.gif",
+      "source_url": "https://raw.githubusercontent.com/YunYueSama/codex-deepseek-pet/main/design/sources/dense-v1/idle-1.png",
+      "source_path": "design/sources/dense-v1/idle-1.png",
+      "author": "YunYueSama",
+      "upstream_repo": "https://github.com/YunYueSama/codex-deepseek-pet",
+      "license": "大肥鱼项目署名许可 1.0",
+      "modified": true,
+      "source_sha256": "b2bfe2dbd7c1a755953cb3185224820df3910cb3b660a26eb8720a3a82ecd1b8",
+      "frames": 16,
+      "output_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "mx1951-issue07-001",
+      "label": "一些肥鱼 · 01",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-01.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-001.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-001.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "7e259af2ae3560bdb62cd4a878c8ae5b9381244d1f97f3225c579cccc00c1954",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-002",
+      "label": "一些肥鱼 · 02",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-02.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-002.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-002.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "e4b70b880ab2f3a764b27603eff55b4d90a64d0e05329d6ccf61528f6f9cd2f0",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-003",
+      "label": "一些肥鱼 · 03",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-03.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-003.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-003.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "59d2005c090b8829bb0231dc65a2dc85395e9ed2dee905949da8f899ac8b32ec",
+      "source_dimensions": [
+        853,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-004",
+      "label": "一些肥鱼 · 04",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-04.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-004.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-004.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "fc2d6668da61441fdfe726bd927bee3cd8eb0c098250e87399cefcc5b915ddd5",
+      "source_dimensions": [
+        853,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-005",
+      "label": "一些肥鱼 · 05",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-05.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-005.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-005.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "ed3401bbaf70150c87062deb8171083692ddf37b8c4e56f6cfa79c4c7a6b462a",
+      "source_dimensions": [
+        853,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-006",
+      "label": "一些肥鱼 · 06",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-06.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-006.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-006.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "8a5a79a9c125220ad20d29b13e2c57eee42cd0ae353a69bd9b80a9fb17c2913c",
+      "source_dimensions": [
+        1280,
+        960
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-007",
+      "label": "一些肥鱼 · 07",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-07.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-007.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-007.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "ac0e91e37858a174a710ca6acc162c399c409959d97698a1097d5c995b7f2bba",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-008",
+      "label": "一些肥鱼 · 08",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-08.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-008.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-008.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "6c1343def9b7addc2c21115d34c350df4a25e1332abea1f8339f3416901a1289",
+      "source_dimensions": [
+        1280,
+        1024
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-009",
+      "label": "一些肥鱼 · 09",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-09.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-009.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-009.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "7989c6e5bdf5cd34356d601aa42eb27f11105227e351378e681242224f47073b",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-010",
+      "label": "一些肥鱼 · 10",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-10.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-010.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-010.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "bb65d09ba28d3e22f5a46bbc1be3a7f2b443d0c364872c5ed97a1cebf5346d75",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-011",
+      "label": "一些肥鱼 · 11",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-11.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-011.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-011.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "40f52eb8498245157f7439abba9242ae4330ca596c2ec2fa97199f1d4c28bd18",
+      "source_dimensions": [
+        960,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-012",
+      "label": "一些肥鱼 · 12",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-12.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-012.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-012.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "39ac0947a7390c4a502e2efa0766fe27fcf9a600eb6c8b592d4d20acab659915",
+      "source_dimensions": [
+        1111,
+        1280
+      ],
+      "format": "webp"
+    },
+    {
+      "id": "mx1951-issue07-013",
+      "label": "一些肥鱼 · 13",
+      "media_type": "static-independent",
+      "category": "food",
+      "output": "memes/food/mx1951-fish-13.webp",
+      "source_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/large/deepseek/issue-07-013.webp",
+      "original_url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/main/dist/submissions/originals/deepseek/issue-07-013.png",
+      "metadata_url": "https://github.com/lmy414/ai-girl-stickers/blob/main/dist/submissions/works.json",
+      "author": "@MX1951",
+      "submitter": "MX1951",
+      "origin": "self-created",
+      "license": "CC0",
+      "license_note": "投稿者在 ai-girl-stickers 的发布清单中标注为 CC0 公共领域。",
+      "tags": [
+        "大肥鱼",
+        "开源",
+        "吃饭",
+        "JK"
+      ],
+      "source_sha256": "57af980fe1d422196637ba568311ff5117bf83084583a546601266414b7352f9",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "format": "webp"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"t": 0, "type": "cmd", "name": "start"}
+{"t": 1500, "type": "tick"}
+{"t": 1801, "type": "tick"}
+{"t": 1802, "type": "cmd", "name": "start"}
+{"t": 3302, "type": "tick"}

@@ -1,0 +1,44 @@
+{"t": 0, "type": "cmd", "name": "ask"}
+{"t": 1, "type": "cmd", "name": "not_now", "value": "疑似读书"}
+{"t": 2.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 2.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 2.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 2.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 3.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 3.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 3.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 3.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 4.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 4.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 4.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 4.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 5.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 5.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 5.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 5.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 6.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 6.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 6.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 6.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 7.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 7.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 7.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 7.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 8.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 8.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 8.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 8.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 9.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 9.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 9.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 9.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 10.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 10.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 10.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 10.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 11.0, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 11.25, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 11.5, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 11.75, "type": "obs", "faces": 1, "up": true, "closed": true, "yaw": 0}
+{"t": 1302, "type": "cmd", "name": "ask"}
+{"t": 1302.5, "type": "tick"}

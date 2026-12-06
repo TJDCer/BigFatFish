@@ -1,0 +1,527 @@
+[
+ {
+  "tone": "sweet",
+  "level": "light",
+  "event": "rest_started",
+  "text": "那我不吵你，歇一会儿"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "陪你安静 {seconds} 秒",
+  "needs": [
+   "seconds"
+  ]
+ },
+ {
+  "tone": "sweet",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "先停下，眼睛休息"
+ },
+ {
+  "tone": "bratty",
+  "level": "light",
+  "event": "rest_started",
+  "text": "就眯一下，不算摸鱼"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "说好了只歇一会儿"
+ },
+ {
+  "tone": "bratty",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "再撑要变咸鱼了"
+ },
+ {
+  "tone": "sleepy",
+  "level": "light",
+  "event": "rest_started",
+  "text": "打个哈欠，一起歇"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "{seconds} 秒，我陪你",
+  "needs": [
+   "seconds"
+  ]
+ },
+ {
+  "tone": "sleepy",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "闭眼，别看屏幕"
+ },
+ {
+  "tone": "proud",
+  "level": "light",
+  "event": "rest_started",
+  "text": "懂得停一下，很厉害"
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "你说停就停，很好"
+ },
+ {
+  "tone": "proud",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "主动休息，比硬撑强"
+ },
+ {
+  "tone": "shy",
+  "level": "light",
+  "event": "rest_started",
+  "text": "那我…陪你歇会儿"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "别看我，先闭眼"
+ },
+ {
+  "tone": "shy",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "我在这儿，慢慢缓"
+ },
+ {
+  "tone": "deadpan",
+  "level": "light",
+  "event": "rest_started",
+  "text": "好，休息。"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "rest_started",
+  "text": "已暂停，{seconds} 秒",
+  "needs": [
+   "seconds"
+  ]
+ },
+ {
+  "tone": "deadpan",
+  "level": "serious",
+  "event": "rest_started",
+  "text": "停。眼睛闭上。"
+ },
+ {
+  "tone": "sweet",
+  "level": "light",
+  "event": "correction",
+  "text": "好，我退后一点"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "correction",
+  "text": "那我先安静"
+ },
+ {
+  "tone": "sweet",
+  "level": "serious",
+  "event": "correction",
+  "text": "收到，不打扰"
+ },
+ {
+  "tone": "bratty",
+  "level": "light",
+  "event": "correction",
+  "text": "哼，我记下了"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "correction",
+  "text": "这次算我多嘴"
+ },
+ {
+  "tone": "bratty",
+  "level": "serious",
+  "event": "correction",
+  "text": "行，我不问了"
+ },
+ {
+  "tone": "sleepy",
+  "level": "light",
+  "event": "correction",
+  "text": "嗯…那我趴会儿"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "correction",
+  "text": "安静 20 分钟"
+ },
+ {
+  "tone": "sleepy",
+  "level": "serious",
+  "event": "correction",
+  "text": "好，我闭嘴"
+ },
+ {
+  "tone": "proud",
+  "level": "light",
+  "event": "correction",
+  "text": "知错就改，还行"
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "correction",
+  "text": "这次是我判断早了"
+ },
+ {
+  "tone": "proud",
+  "level": "serious",
+  "event": "correction",
+  "text": "我退一步"
+ },
+ {
+  "tone": "shy",
+  "level": "light",
+  "event": "correction",
+  "text": "对不起，我退后"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "correction",
+  "text": "那我小声点"
+ },
+ {
+  "tone": "shy",
+  "level": "serious",
+  "event": "correction",
+  "text": "是我看错了"
+ },
+ {
+  "tone": "deadpan",
+  "level": "light",
+  "event": "correction",
+  "text": "记下：这次不该问"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "correction",
+  "text": "退后 {seconds} 秒",
+  "needs": [
+   "seconds"
+  ]
+ },
+ {
+  "tone": "deadpan",
+  "level": "serious",
+  "event": "correction",
+  "text": "不问了。"
+ },
+ {
+  "tone": "sweet",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "这轮辛苦啦"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "{minutes} 分钟，喝口水吧",
+  "needs": [
+   "minutes"
+  ]
+ },
+ {
+  "tone": "sweet",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "先起身走两步"
+ },
+ {
+  "tone": "bratty",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "居然真坐住了"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "行吧，算你厉害"
+ },
+ {
+  "tone": "bratty",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "今天第 {count} 轮，可以",
+  "needs": [
+   "count"
+  ]
+ },
+ {
+  "tone": "sleepy",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "坐这么久，困了吧"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "伸个懒腰"
+ },
+ {
+  "tone": "sleepy",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "眼睛该歇了"
+ },
+ {
+  "tone": "proud",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "这轮 {minutes} 分钟没摸鱼",
+  "needs": [
+   "minutes"
+  ]
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "完成一轮，我记下了"
+ },
+ {
+  "tone": "proud",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "今天状态不错"
+ },
+ {
+  "tone": "shy",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "你认真起来真好看"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "我就在旁边"
+ },
+ {
+  "tone": "shy",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "辛苦了，真的"
+ },
+ {
+  "tone": "deadpan",
+  "level": "light",
+  "event": "focus_completed",
+  "text": "完成。"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "focus_completed",
+  "text": "一轮结束"
+ },
+ {
+  "tone": "deadpan",
+  "level": "serious",
+  "event": "focus_completed",
+  "text": "去休息。"
+ },
+ {
+  "tone": "sweet",
+  "level": "light",
+  "event": "pet",
+  "text": "嘿嘿，再来一下"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "pet",
+  "text": "尾巴藏不住了"
+ },
+ {
+  "tone": "sweet",
+  "level": "serious",
+  "event": "pet",
+  "text": "别停…"
+ },
+ {
+  "tone": "bratty",
+  "level": "light",
+  "event": "pet",
+  "text": "才不是想被摸"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "pet",
+  "text": "就一下，够了"
+ },
+ {
+  "tone": "bratty",
+  "level": "serious",
+  "event": "pet",
+  "text": "摸头也没用"
+ },
+ {
+  "tone": "sleepy",
+  "level": "light",
+  "event": "pet",
+  "text": "呼…困了"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "pet",
+  "text": "摸头会睡着的"
+ },
+ {
+  "tone": "sleepy",
+  "level": "serious",
+  "event": "pet",
+  "text": "让我趴会儿"
+ },
+ {
+  "tone": "proud",
+  "level": "light",
+  "event": "pet",
+  "text": "摸吧，今天表现好"
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "pet",
+  "text": "允许你摸一下"
+ },
+ {
+  "tone": "proud",
+  "level": "serious",
+  "event": "pet",
+  "text": "嗯，不错"
+ },
+ {
+  "tone": "shy",
+  "level": "light",
+  "event": "pet",
+  "text": "别、别摸头"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "pet",
+  "text": "脸有点热"
+ },
+ {
+  "tone": "shy",
+  "level": "serious",
+  "event": "pet",
+  "text": "轻一点…"
+ },
+ {
+  "tone": "deadpan",
+  "level": "light",
+  "event": "pet",
+  "text": "摸到了。"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "pet",
+  "text": "好。"
+ },
+ {
+  "tone": "deadpan",
+  "level": "serious",
+  "event": "pet",
+  "text": "够了。"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "开始啦，我陪你"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "又开工了？"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "先坐好"
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "这轮加油"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "我安静看着"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "focus_started",
+  "text": "开始。"
+ },
+ {
+  "tone": "sweet",
+  "level": "normal",
+  "event": "break_started",
+  "text": "休息时间到"
+ },
+ {
+  "tone": "bratty",
+  "level": "normal",
+  "event": "break_started",
+  "text": "终于舍得停了"
+ },
+ {
+  "tone": "sleepy",
+  "level": "normal",
+  "event": "break_started",
+  "text": "去躺会儿"
+ },
+ {
+  "tone": "proud",
+  "level": "normal",
+  "event": "break_started",
+  "text": "按时休息，好习惯"
+ },
+ {
+  "tone": "shy",
+  "level": "normal",
+  "event": "break_started",
+  "text": "我也歇一下"
+ },
+ {
+  "tone": "deadpan",
+  "level": "normal",
+  "event": "break_started",
+  "text": "休息。"
+ }
+]

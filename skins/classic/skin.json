@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "classic",
+  "bg": "#E8EAF0",
+  "card": "#F7F7FA",
+  "ink": "#1C1C1E",
+  "subink": "#606068",
+  "accent": "#007AFF",
+  "bubble_bg": "#F7F7FA",
+  "bubble_ink": "#1C1C1E",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "Microsoft YaHei",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "external_source": "paper_fibers.png"
+}

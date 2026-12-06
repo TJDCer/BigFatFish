@@ -1,0 +1,86 @@
+[
+  {
+    "file": "pixel.ttf",
+    "url": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip",
+    "sha256": "7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e",
+    "license": "OFL-1.1",
+    "notes": "pixel.ttf extracted zh-Hans TTF from release ZIP"
+  },
+  {
+    "file": "wenkai.ttf",
+    "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+    "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+    "license": "OFL-1.1",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "pixel-OFL.txt",
+    "url": "https://raw.githubusercontent.com/TakWolf/fusion-pixel-font/master/LICENSE-OFL",
+    "sha256": "bc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63",
+    "license": "OFL-1.1",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "wenkai-OFL.txt",
+    "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/main/OFL.txt",
+    "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+    "license": "OFL-1.1",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "tech.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf",
+    "sha256": "54f0c0df4308cd74cd0f2fd3494ae054dbc4a1fd6fa7d71f4807eb4cdd8b4136",
+    "license": "OFL-1.1",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "tech-OFL.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolqingkehuangyou/OFL.txt",
+    "sha256": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
+    "license": "OFL-1.1",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "dark_mosaic.png",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/dark_mosaic.png",
+    "sha256": "9ecf958ab57002f5224ba290e89640ee2aa12175417c45c5097723fa70ecc037",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "paper_fibers.png",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/paper_fibers.png",
+    "sha256": "07bbdf0984fab19e1751e0508b450ef505d47a37a292186da6f4c383df459d49",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "cubes.png",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/cubes.png",
+    "sha256": "da6faadda2796ba5d6b3ff03de905d3688209175bc7ed0754e4d88e254096701",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "dark_fish_skin.png",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/dark_fish_skin.png",
+    "sha256": "984e11babd0db0c157f5ccb8219dd89d328ab99d744de17bf69b4c63ed8c93d4",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "black_scales.png",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/black_scales.png",
+    "sha256": "86252227f0a285c45a69f57641a49673438073bf3f806af6395253833b7cdc7b",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  },
+  {
+    "file": "README.md",
+    "url": "https://raw.githubusercontent.com/subtlepatterns/SubtlePatterns/master/README.md",
+    "sha256": "4de785bc991548f5b7b63925d352c6772756a77b697608ad51c49c11aeacd2f3",
+    "license": "CC-BY-SA-3.0",
+    "notes": "original downloaded file"
+  }
+]

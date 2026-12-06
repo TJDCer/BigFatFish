@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "pixel_console",
+  "bg": "#E8EAF0",
+  "card": "#202D32",
+  "ink": "#E0F3CB",
+  "subink": "#B5C8AB",
+  "accent": "#B5E99A",
+  "bubble_bg": "#202D32",
+  "bubble_ink": "#E0F3CB",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "Fusion Pixel 12px zh-Hans",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "font_file": "font.ttf",
+  "external_source": "dark_mosaic.png"
+}

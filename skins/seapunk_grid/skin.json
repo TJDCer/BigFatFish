@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "seapunk_grid",
+  "bg": "#E8EAF0",
+  "card": "#E4FBF6",
+  "ink": "#173C4B",
+  "subink": "#3D6874",
+  "accent": "#7553A2",
+  "bubble_bg": "#E4FBF6",
+  "bubble_ink": "#173C4B",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "ZCOOL QingKe HuangYou",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "font_file": "font.ttf",
+  "external_source": "cubes.png"
+}

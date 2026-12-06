@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "lace_diary",
+  "bg": "#E8EAF0",
+  "card": "#FFF5EF",
+  "ink": "#503943",
+  "subink": "#765B65",
+  "accent": "#9B4666",
+  "bubble_bg": "#FFF5EF",
+  "bubble_ink": "#503943",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "LXGW WenKai",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "font_file": "font.ttf",
+  "external_source": "paper_fibers.png"
+}

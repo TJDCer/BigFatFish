@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "abyss_radar",
+  "bg": "#E8EAF0",
+  "card": "#071F2B",
+  "ink": "#E0F9FF",
+  "subink": "#A7CFD9",
+  "accent": "#77E2CB",
+  "bubble_bg": "#071F2B",
+  "bubble_ink": "#E0F9FF",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "ZCOOL QingKe HuangYou",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "font_file": "font.ttf",
+  "external_source": "black_scales.png"
+}

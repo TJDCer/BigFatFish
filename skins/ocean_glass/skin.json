@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "ocean_glass",
+  "bg": "#E8EAF0",
+  "card": "#073C57",
+  "ink": "#EFFBFF",
+  "subink": "#B1D5E4",
+  "accent": "#A9B9FF",
+  "bubble_bg": "#073C57",
+  "bubble_ink": "#EFFBFF",
+  "mat": "#767680",
+  "radius": 12,
+  "font": "ZCOOL QingKe HuangYou",
+  "assets": {
+    "panel": "panel.png",
+    "preview": "preview.png"
+  },
+  "texture": "texture.png",
+  "font_file": "font.ttf",
+  "external_source": "dark_fish_skin.png"
+}

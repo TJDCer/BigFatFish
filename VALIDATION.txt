@@ -1,0 +1,14 @@
+BigFishPet latest / 2026-12-06
+Included: six skin layouts, independent roaming character, hand waves, micro interactions, persona/growth presentation.
+Related tests: 94 PASS; final capture isolation checks: 43 PASS; six skin smoke tests PASS.
+Full unittest discovery: 405 tests, 9 failures and 10 errors in pre-existing legacy persona/brain/CLI compatibility. Not a fully green test suite.
+Windows minimal edition excludes PyTorch / Ultralytics / automatic YOLO cup recognition.
+No developer settings, growth, memories, diaries or runtime logs included.
+classic GUI smoke PASS
+ocean_glass GUI smoke PASS
+pixel_console GUI smoke PASS
+lace_diary GUI smoke PASS
+abyss_radar GUI smoke PASS
+seapunk_grid GUI smoke PASS
+no-micro GUI smoke PASS
+piped backend without camera PASS: ready,state,bye
